@@ -1,0 +1,30 @@
+Python Programming
+
+Week1:
+Introduction and setting up environment
+Python Syntax,variables and Data Types
+Operation and Expression
+Conditional Statment
+Looping concept
+Project : Claculator
+
+Week 2:
+Function and Modules
+List,Tupes,Sets,Dictonaries
+List and dictionary Comprehensions
+Project:Build a contact book
+
+week 3: 
+String Manipulation
+Regular Expression
+File Handling
+Project:
+
+Week 4:
+Exception Handling
+Lambda Function
+Map,Filter,Reduce
+Generators/Decorators
+
+Final Exam 
+
